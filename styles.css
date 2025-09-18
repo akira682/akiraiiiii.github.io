@@ -1,0 +1,19 @@
+.main {
+    font-size: 25px;
+    background: brown;
+      color: yellow;
+      margin: 100px;
+      padding: 400px;
+      width: 500px;
+      height: 250px;
+}
+.flex{
+    display: flex;
+    gap: 70px;
+}
+.font{
+    font-size: 55px;
+}
+.aboba{
+    font-size: 100px;
+}
